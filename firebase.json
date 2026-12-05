@@ -28,7 +28,11 @@
     "providers": {
       "googleSignIn": {
         "oAuthBrandDisplayName": "Marmol Encimeras",
-        "supportEmail": "criss.cele@gmail.com"
+        "supportEmail": "criss.cele@gmail.com",
+        "authorizedRedirectUris": [
+          "https://marmol-dusky.vercel.app",
+          "http://localhost:3000"
+        ]
       }
     }
   }
