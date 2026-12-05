@@ -1,0 +1,8 @@
+node_modules
+build
+.env.local
+.env.production.local
+.firebase
+firestore-debug.log
+ui-debug.log
+.vercel
