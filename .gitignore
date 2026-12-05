@@ -6,3 +6,4 @@ build
 firestore-debug.log
 ui-debug.log
 .vercel
+dist
