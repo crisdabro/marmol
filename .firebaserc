@@ -1,5 +1,7 @@
 {
   "projects": {
     "default": "marmol-encimeras"
-  }
+  },
+  "targets": {},
+  "etags": {}
 }
