@@ -22,9 +22,15 @@ function Presupuesto() {
   const [formExplorador] = Form.useForm();
 
   const uploadFile = async (file) => {
-    const fileRef = ref(storage, `presupuestos/${Date.now()}_${file.name}`);
-    await uploadBytes(fileRef, file);
-    return getDownloadURL(fileRef);
+    try {
+      const fileRef = ref(storage, `presupuestos/${Date.now()}_${file.name}`);
+      await uploadBytes(fileRef, file);
+      return getDownloadURL(fileRef);
+    } catch (err) {
+      console.warn('File upload failed, continuing without attachment:', err);
+      message.warning('No se pudo subir el archivo, pero tu solicitud se enviará igualmente.');
+      return null;
+    }
   };
 
   const handleSubmitExperto = async (values) => {
