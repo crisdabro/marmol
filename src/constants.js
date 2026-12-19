@@ -29,7 +29,7 @@ export const MATERIALS = [
     name: 'Negro Marquina',
     type: 'marmol',
     description: 'Negro profundo con vetas blancas. Sofisticación y contraste para diseños modernos.',
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=600&h=400&fit=crop',
     installed: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=500&fit=crop',
   },
   {
@@ -61,7 +61,7 @@ export const MATERIALS = [
     name: 'Blanco Macael',
     type: 'marmol',
     description: 'Mármol español blanco puro. Luminosidad y limpieza para baños y cocinas.',
-    image: 'https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1600566752229-250ed79470f8?w=600&h=400&fit=crop',
     installed: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?w=800&h=500&fit=crop',
   },
   {
